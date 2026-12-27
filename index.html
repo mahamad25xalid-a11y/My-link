@@ -4,350 +4,272 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050816">
-<title>Muhamad Xalid</title>
+<title>Muhamad Xalid | Cyber Profile</title>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', 'Segoe UI', sans-serif;
 }
 
 body {
     min-height: 100vh;
+    background: #030610;
+    color: #fff;
+    font-family: 'Courier New', monospace;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 30px 16px;
-    background: #050816;
-    color: #f8fafc;
     overflow-x: hidden;
-    position: relative;
+    padding: 25px 15px;
 }
 
+/* Cyber animated background */
 body::before {
     content: "";
     position: fixed;
     inset: -50%;
-    z-index: -2;
     background:
-        radial-gradient(circle at 25% 30%, #0e7490 0%, transparent 25%),
-        radial-gradient(circle at 75% 70%, #4338ca 0%, transparent 28%),
-        radial-gradient(circle at 50% 50%, #111827 0%, #050816 60%);
-    animation: backgroundMove 12s ease-in-out infinite alternate;
+      radial-gradient(circle at 25% 30%, #003cff44, transparent 35%),
+      radial-gradient(circle at 75% 70%, #a000ff33, transparent 35%);
+    animation: backgroundMove 10s infinite alternate ease-in-out;
+    z-index: -2;
 }
 
-body::after {
-    content: "";
+.grid {
     position: fixed;
     inset: 0;
-    z-index: -1;
-    opacity: .22;
     background-image:
-        radial-gradient(#38bdf8 1px, transparent 1px);
-    background-size: 35px 35px;
-    animation: starsMove 35s linear infinite;
+      linear-gradient(#00eaff12 1px, transparent 1px),
+      linear-gradient(90deg, #00eaff12 1px, transparent 1px);
+    background-size: 40px 40px;
+    transform: perspective(500px) rotateX(25deg) scale(1.5);
+    animation: gridMove 8s linear infinite;
+    z-index: -1;
+}
+
+@keyframes gridMove {
+    from { background-position: 0 0; }
+    to { background-position: 0 40px; }
 }
 
 @keyframes backgroundMove {
-    0% {
-        transform: translate(-3%, -2%) scale(1);
-    }
-    100% {
-        transform: translate(3%, 2%) scale(1.12);
-    }
+    from { transform: translate(-5%, -5%); }
+    to { transform: translate(5%, 5%); }
 }
 
-@keyframes starsMove {
-    from { background-position: 0 0; }
-    to { background-position: 250px 250px; }
-}
-
-.developer-card {
+/* Main profile card */
+.card {
     width: 100%;
-    max-width: 410px;
-    padding: 38px 25px 28px;
+    max-width: 390px;
+    background: rgba(5, 12, 30, 0.88);
+    border: 1px solid #00eaff88;
+    border-radius: 18px;
+    padding: 30px 22px;
+    text-align: center;
     position: relative;
-    overflow: hidden;
-    border-radius: 28px;
-    background: rgba(12, 18, 35, .72);
-    border: 1px solid rgba(56, 189, 248, .25);
-    backdrop-filter: blur(22px);
-    -webkit-backdrop-filter: blur(22px);
     box-shadow:
-        0 25px 80px rgba(0, 0, 0, .5),
-        0 0 35px rgba(56, 189, 248, .08);
-    animation: cardEnter 1s ease both;
+      0 0 20px #00eaff22,
+      0 0 60px #0055ff22,
+      inset 0 0 25px #00eaff0a;
+    backdrop-filter: blur(12px);
+    animation: cardGlow 3s infinite alternate;
 }
 
-.developer-card::before {
+@keyframes cardGlow {
+    from { box-shadow: 0 0 15px #00eaff22; }
+    to { box-shadow: 0 0 35px #00eaff55, 0 0 60px #a000ff22; }
+}
+
+/* Cyber corner decorations */
+.card::before,
+.card::after {
     content: "";
     position: absolute;
-    top: -100px;
-    left: -100px;
-    width: 220px;
-    height: 220px;
+    width: 35px;
+    height: 35px;
+    border-color: #00eaff;
+    border-style: solid;
+}
+
+.card::before {
+    top: -1px;
+    left: -1px;
+    border-width: 2px 0 0 2px;
+}
+
+.card::after {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 2px 2px 0;
+}
+
+/* Profile picture */
+.avatar {
+    width: 125px;
+    height: 125px;
+    margin: 0 auto 22px;
+    padding: 4px;
     border-radius: 50%;
-    background: rgba(56, 189, 248, .12);
-    filter: blur(60px);
-    animation: glowMove 7s ease-in-out infinite alternate;
-    pointer-events: none;
+    background: linear-gradient(135deg, #00eaff, #7b00ff, #00eaff);
+    background-size: 300% 300%;
+    animation: borderFlow 4s linear infinite;
+    box-shadow: 0 0 25px #00eaff66;
 }
 
-@keyframes glowMove {
-    to {
-        transform: translate(230px, 300px);
-        background: rgba(129, 140, 248, .16);
-    }
-}
-
-@keyframes cardEnter {
-    from {
-        opacity: 0;
-        transform: translateY(35px) scale(.96);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-
-.profile-wrapper {
-    position: relative;
-    width: 132px;
-    height: 132px;
-    margin: 0 auto 24px;
-    animation: profileFloat 4s ease-in-out infinite;
-}
-
-@keyframes profileFloat {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-7px); }
-}
-
-.profile-wrapper::before {
-    content: "";
-    position: absolute;
-    inset: -7px;
-    border-radius: 50%;
-    background: conic-gradient(
-        from 0deg,
-        #38bdf8,
-        #818cf8,
-        #c084fc,
-        #38bdf8
-    );
-    animation: rotateBorder 5s linear infinite;
-}
-
-@keyframes rotateBorder {
-    to { transform: rotate(360deg); }
-}
-
-.profile-wrapper img {
-    position: relative;
+.avatar img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     border-radius: 50%;
-    border: 4px solid #080d1b;
-    display: block;
+    border: 3px solid #030610;
 }
 
+@keyframes borderFlow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 300% 50%; }
+}
+
+/* Name glitch effect */
 h1 {
-    text-align: center;
-    font-size: 27px;
-    font-weight: 800;
-    letter-spacing: .4px;
-    color: #fff;
-    margin-bottom: 30px;
-    text-shadow: 0 0 20px rgba(56, 189, 248, .15);
+    font-size: 24px;
+    letter-spacing: 2px;
+    color: #00eaff;
+    text-shadow: 0 0 12px #00eaff;
+    margin-bottom: 10px;
+    animation: glitch 3s infinite;
 }
 
-.links-box {
+@keyframes glitch {
+    0%, 95%, 100% { transform: none; }
+    96% { transform: skewX(3deg); text-shadow: -3px 0 #ff00ff, 3px 0 #00eaff; }
+    97% { transform: skewX(-3deg); }
+    98% { transform: none; }
+}
+
+.tag {
+    color: #8999bb;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.line {
+    height: 1px;
+    width: 80%;
+    margin: 0 auto 25px;
+    background: linear-gradient(90deg, transparent, #00eaff, #a000ff, transparent);
+}
+
+/* Social buttons */
+.links {
     display: flex;
     flex-direction: column;
-    gap: 13px;
+    gap: 12px;
 }
 
-.dev-link {
+.links a {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 17px 19px;
-    border-radius: 15px;
+    justify-content: center;
+    gap: 14px;
+    padding: 13px;
+    color: #d9faff;
     text-decoration: none;
-    color: #e2e8f0;
-    background: rgba(30, 41, 59, .45);
-    border: 1px solid rgba(148, 163, 184, .12);
-    font-size: 15px;
-    font-weight: 600;
+    border: 1px solid #00eaff44;
+    border-radius: 8px;
+    background: #00eaff08;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
     position: relative;
     overflow: hidden;
-    transition: .3s ease;
-    animation: linkEnter .7s ease both;
 }
 
-@keyframes linkEnter {
-    from {
-        opacity: 0;
-        transform: translateX(-15px);
-    }
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
+.links a i {
+    font-size: 19px;
+    color: #00eaff;
 }
 
-.dev-link:nth-child(1) { animation-delay: .15s; }
-.dev-link:nth-child(2) { animation-delay: .25s; }
-.dev-link:nth-child(3) { animation-delay: .35s; }
-.dev-link:nth-child(4) { animation-delay: .45s; }
-.dev-link:nth-child(5) { animation-delay: .55s; }
-.dev-link:nth-child(6) { animation-delay: .65s; }
-.dev-link:nth-child(7) { animation-delay: .75s; }
-
-.dev-link div {
-    display: flex;
-    align-items: center;
-    gap: 15px;
+.links a:hover {
+    background: #00eaff18;
+    border-color: #00eaff;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px #00eaff44;
 }
 
-.dev-link div i {
-    width: 22px;
-    text-align: center;
-    font-size: 20px;
-    transition: .3s;
+.links a:hover i {
+    color: #fff;
+    text-shadow: 0 0 15px #00eaff;
 }
-
-.dev-link i.arrow {
-    font-size: 12px;
-    color: #64748b;
-    transition: .3s;
-}
-
-.dev-link:hover {
-    transform: translateY(-3px) scale(1.015);
-    background: rgba(56, 189, 248, .10);
-    border-color: rgba(56, 189, 248, .5);
-    box-shadow: 0 8px 25px rgba(56, 189, 248, .09);
-}
-
-.dev-link:hover div i {
-    transform: scale(1.15);
-}
-
-.dev-link:hover i.arrow {
-    color: #38bdf8;
-    transform: translateX(5px);
-}
-
-.fa-facebook { color: #1877F2; }
-.fa-snapchat { color: #FFFC00; }
-.fa-telegram { color: #27A7E7; }
-.fa-whatsapp { color: #25D366; }
-.fa-viber { color: #A78BFA; }
-.fa-tiktok { color: #fff; }
-.fa-youtube { color: #FF0000; }
 
 .footer {
-    text-align: center;
-    margin-top: 27px;
-    font-size: 11px;
-    color: #64748b;
-    letter-spacing: 1px;
+    margin-top: 25px;
+    color: #526987;
+    font-size: 10px;
+    letter-spacing: 2px;
 }
 
 .footer span {
-    color: #38bdf8;
+    color: #00eaff;
 }
 
-@media (max-width: 480px) {
-    body {
-        padding: 20px 14px;
-    }
-
-    .developer-card {
-        padding: 35px 20px 25px;
-        border-radius: 24px;
-    }
-
-    h1 {
-        font-size: 25px;
-    }
-
-    .dev-link {
-        padding: 16px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
-}
 </style>
 </head>
 
 <body>
 
-<div class="developer-card">
+<div class="grid"></div>
 
-    <div class="profile-wrapper">
-        <img src="me.png" alt="Muhamad Xalid Profile">
+<div class="card">
+
+    <div class="avatar">
+        <img src="me.png" alt="Muhamad Xalid">
     </div>
 
-    <h1>Muhamad Xalid</h1>
+    <h1>MUHAMAD XALID</h1>
+    <p class="tag">[ CYBER PROFILE // ONLINE ]</p>
 
-    <div class="links-box">
+    <div class="line"></div>
 
-        <a class="dev-link" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank" rel="noopener noreferrer">
-            <div><i class="fab fa-facebook"></i> Facebook</div>
-            <i class="fas fa-chevron-right arrow"></i>
+    <div class="links">
+
+        <a href="https://www.facebook.com/share/18Wpzeyend/" target="_blank">
+            <i class="fab fa-facebook"></i> FACEBOOK
         </a>
 
-        <a class="dev-link" href="https://wa.me/9647503135235" target="_blank" rel="noopener noreferrer">
-            <div><i class="fab fa-whatsapp"></i> WhatsApp</div>
-            <i class="fas fa-chevron-right arrow"></i>
+        <a href="https://wa.me/9647503135235" target="_blank">
+            <i class="fab fa-whatsapp"></i> WHATSAPP
         </a>
 
-        <a class="dev-link" href="https://t.me/Muhamadxalid0" target="_blank" rel="noopener noreferrer">
-            <div><i class="fab fa-telegram"></i> Telegram</div>
-            <i class="fas fa-chevron-right arrow"></i>
+        <a href="https://t.me/Muhamadxalid0" target="_blank">
+            <i class="fab fa-telegram"></i> TELEGRAM
         </a>
 
-        <a class="dev-link" href="viber://add?number=9647503135235">
-            <div><i class="fab fa-viber"></i> Viber</div>
-            <i class="fas fa-chevron-right arrow"></i>
+        <a href="viber://add?number=9647503135235">
+            <i class="fab fa-viber"></i> VIBER
         </a>
 
-        <a class="dev-link" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank" rel="noopener noreferrer">
-            <div><i class="fab fa-tiktok"></i> TikTok</div>
-            <i class="fas fa-chevron-right arrow"></i>
+        <a href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank">
+            <i class="fab fa-tiktok"></i> TIKTOK
         </a>
 
-        <a class="dev-link" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank" rel="noopener noreferrer">
-            <div><i class="fab fa-youtube"></i> YouTube</div>
-            <i class="fas fa-chevron-right arrow"></i>
+        <a href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank">
+            <i class="fab fa-youtube"></i> YOUTUBE
         </a>
 
-        <a class="dev-link" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank" rel="noopener noreferrer">
-            <div><i class="fab fa-snapchat"></i> Snapchat</div>
-            <i class="fas fa-chevron-right arrow"></i>
+        <a href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank">
+            <i class="fab fa-snapchat"></i> SNAPCHAT
         </a>
 
     </div>
 
     <div class="footer">
-        DESIGNED BY <span>MUHAMAD XALID</span> © 2026
+        SYSTEM DESIGNED BY <span>Muhamad Xalid</span> © 2026
     </div>
 
 </div>
