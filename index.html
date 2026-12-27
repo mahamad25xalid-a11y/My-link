@@ -1,182 +1,355 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muhamad Xalid | Software Engineer</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
+<meta name="theme-color" content="#050816">
+<title>Muhamad Xalid</title>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+    background: #050816;
+    color: #f8fafc;
+    overflow-x: hidden;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -50%;
+    z-index: -2;
+    background:
+        radial-gradient(circle at 25% 30%, #0e7490 0%, transparent 25%),
+        radial-gradient(circle at 75% 70%, #4338ca 0%, transparent 28%),
+        radial-gradient(circle at 50% 50%, #111827 0%, #050816 60%);
+    animation: backgroundMove 12s ease-in-out infinite alternate;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    opacity: .22;
+    background-image:
+        radial-gradient(#38bdf8 1px, transparent 1px);
+    background-size: 35px 35px;
+    animation: starsMove 35s linear infinite;
+}
+
+@keyframes backgroundMove {
+    0% {
+        transform: translate(-3%, -2%) scale(1);
+    }
+    100% {
+        transform: translate(3%, 2%) scale(1.12);
+    }
+}
+
+@keyframes starsMove {
+    from { background-position: 0 0; }
+    to { background-position: 250px 250px; }
+}
+
+.developer-card {
+    width: 100%;
+    max-width: 410px;
+    padding: 38px 25px 28px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 28px;
+    background: rgba(12, 18, 35, .72);
+    border: 1px solid rgba(56, 189, 248, .25);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, .5),
+        0 0 35px rgba(56, 189, 248, .08);
+    animation: cardEnter 1s ease both;
+}
+
+.developer-card::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(56, 189, 248, .12);
+    filter: blur(60px);
+    animation: glowMove 7s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes glowMove {
+    to {
+        transform: translate(230px, 300px);
+        background: rgba(129, 140, 248, .16);
+    }
+}
+
+@keyframes cardEnter {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.profile-wrapper {
+    position: relative;
+    width: 132px;
+    height: 132px;
+    margin: 0 auto 24px;
+    animation: profileFloat 4s ease-in-out infinite;
+}
+
+@keyframes profileFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+.profile-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    border-radius: 50%;
+    background: conic-gradient(
+        from 0deg,
+        #38bdf8,
+        #818cf8,
+        #c084fc,
+        #38bdf8
+    );
+    animation: rotateBorder 5s linear infinite;
+}
+
+@keyframes rotateBorder {
+    to { transform: rotate(360deg); }
+}
+
+.profile-wrapper img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #080d1b;
+    display: block;
+}
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: .4px;
+    color: #fff;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px rgba(56, 189, 248, .15);
+}
+
+.links-box {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.dev-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 19px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #e2e8f0;
+    background: rgba(30, 41, 59, .45);
+    border: 1px solid rgba(148, 163, 184, .12);
+    font-size: 15px;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: .3s ease;
+    animation: linkEnter .7s ease both;
+}
+
+@keyframes linkEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.dev-link:nth-child(1) { animation-delay: .15s; }
+.dev-link:nth-child(2) { animation-delay: .25s; }
+.dev-link:nth-child(3) { animation-delay: .35s; }
+.dev-link:nth-child(4) { animation-delay: .45s; }
+.dev-link:nth-child(5) { animation-delay: .55s; }
+.dev-link:nth-child(6) { animation-delay: .65s; }
+.dev-link:nth-child(7) { animation-delay: .75s; }
+
+.dev-link div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.dev-link div i {
+    width: 22px;
+    text-align: center;
+    font-size: 20px;
+    transition: .3s;
+}
+
+.dev-link i.arrow {
+    font-size: 12px;
+    color: #64748b;
+    transition: .3s;
+}
+
+.dev-link:hover {
+    transform: translateY(-3px) scale(1.015);
+    background: rgba(56, 189, 248, .10);
+    border-color: rgba(56, 189, 248, .5);
+    box-shadow: 0 8px 25px rgba(56, 189, 248, .09);
+}
+
+.dev-link:hover div i {
+    transform: scale(1.15);
+}
+
+.dev-link:hover i.arrow {
+    color: #38bdf8;
+    transform: translateX(5px);
+}
+
+.fa-facebook { color: #1877F2; }
+.fa-snapchat { color: #FFFC00; }
+.fa-telegram { color: #27A7E7; }
+.fa-whatsapp { color: #25D366; }
+.fa-viber { color: #A78BFA; }
+.fa-tiktok { color: #fff; }
+.fa-youtube { color: #FF0000; }
+
+.footer {
+    text-align: center;
+    margin-top: 27px;
+    font-size: 11px;
+    color: #64748b;
+    letter-spacing: 1px;
+}
+
+.footer span {
+    color: #38bdf8;
+}
+
+@media (max-width: 480px) {
     body {
-        background: radial-gradient(circle at center, #1a1f29 0%, #0a0c10 100%);
-        color: #e2e8f0;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: 100vh;
-        padding: 20px;
+        padding: 20px 14px;
     }
 
     .developer-card {
-        width: 100%;
-        max-width: 380px;
-        background: rgba(18, 24, 38, 0.85);
-        border: 1px solid rgba(56, 189, 248, 0.2);
-        backdrop-filter: blur(12px);
-        padding: 40px 25px;
+        padding: 35px 20px 25px;
         border-radius: 24px;
-        text-align: center;
-        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-    }
-
-    .profile-wrapper {
-        position: relative;
-        width: 130px;
-        height: 130px;
-        margin: 0 auto 20px;
-    }
-
-    .profile-wrapper img {
-        width: 100%;
-        height: 100%;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 3px solid #38bdf8;
-        box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
-    }
-
-    .online-dot {
-        position: absolute;
-        bottom: 8px;
-        right: 8px;
-        width: 16px;
-        height: 16px;
-        background-color: #10b981;
-        border: 3px solid #121826;
-        border-radius: 50%;
     }
 
     h1 {
-        font-size: 26px;
-        color: #ffffff;
-        font-weight: 700;
-        margin-bottom: 6px;
-        letter-spacing: 0.5px;
-    }
-
-    .title-tag {
-        display: inline-block;
-        font-size: 13px;
-        color: #38bdf8;
-        background: rgba(56, 189, 248, 0.1);
-        padding: 4px 12px;
-        border-radius: 50px;
-        font-weight: 600;
-        margin-bottom: 25px;
-        border: 1px solid rgba(56, 189, 248, 0.2);
-    }
-
-    .links-box {
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
+        font-size: 25px;
     }
 
     .dev-link {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        background: rgba(30, 41, 59, 0.7);
-        border: 1px solid rgba(255, 255, 255, 0.05);
-        color: #f1f5f9;
-        text-decoration: none;
-        padding: 16px 20px;
-        border-radius: 14px;
-        font-size: 16px;
-        font-weight: 600;
-        transition: all 0.3s ease;
+        padding: 16px;
     }
+}
 
-    .dev-link div {
-        display: flex;
-        align-items: center;
-        gap: 15px;
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
     }
-
-    .dev-link i.arrow {
-        font-size: 12px;
-        opacity: 0.5;
-        transition: transform 0.3s ease;
-    }
-
-    .dev-link:hover {
-        background: rgba(56, 189, 248, 0.15);
-        border-color: #38bdf8;
-        transform: translateY(-2px);
-    }
-
-    .dev-link:hover i.arrow {
-        transform: translateX(4px);
-        opacity: 1;
-    }
-
-    /* ڕەنگی تایبەتی ئایکۆنەکان */
-    .fa-facebook { color: #1877F2; }
-    .fa-snapchat { color: #EBAE00; }
-    .fa-telegram { color: #27A7E7; }
-    .fa-whatsapp { color: #25D366; }
-    .fa-viber { color: #734098; }
-    .fa-tiktok { color: #ffffff; }
-    .fa-youtube { color: #FF0000; }
+}
 </style>
 </head>
+
 <body>
 
 <div class="developer-card">
+
     <div class="profile-wrapper">
-        <img src="me.png">
-        <div class="online-dot"></div>
+        <img src="me.png" alt="Muhamad Xalid Profile">
     </div>
 
     <h1>Muhamad Xalid</h1>
-    <span class="title-tag">&lt; Software Developer /&gt;</span>
 
     <div class="links-box">
-        <a class="dev-link" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank">
-            <div><i class="fab fa-facebook fa-lg"></i> Facebook</div>
+
+        <a class="dev-link" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank" rel="noopener noreferrer">
+            <div><i class="fab fa-facebook"></i> Facebook</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
-        <a class="dev-link" href="https://wa.me/9647503135235" target="_blank">
-            <div><i class="fab fa-whatsapp fa-lg"></i> WhatsApp</div>
+
+        <a class="dev-link" href="https://wa.me/9647503135235" target="_blank" rel="noopener noreferrer">
+            <div><i class="fab fa-whatsapp"></i> WhatsApp</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
-        <a class="dev-link" href="https://t.me/Muhamadxalid0" target="_blank">
-            <div><i class="fab fa-telegram fa-lg"></i> Telegram</div>
+
+        <a class="dev-link" href="https://t.me/Muhamadxalid0" target="_blank" rel="noopener noreferrer">
+            <div><i class="fab fa-telegram"></i> Telegram</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
-        <a class="dev-link" href="viber://add?number=9647503135235" target="_blank">
-            <div><i class="fab fa-viber fa-lg"></i> Viber</div>
+
+        <a class="dev-link" href="viber://add?number=9647503135235">
+            <div><i class="fab fa-viber"></i> Viber</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
-        <a class="dev-link" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank">
-            <div><i class="fab fa-tiktok fa-lg"></i> TikTok</div>
+
+        <a class="dev-link" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank" rel="noopener noreferrer">
+            <div><i class="fab fa-tiktok"></i> TikTok</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
-        <a class="dev-link" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank">
-            <div><i class="fab fa-youtube fa-lg"></i> YouTube</div>
+
+        <a class="dev-link" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank" rel="noopener noreferrer">
+            <div><i class="fab fa-youtube"></i> YouTube</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
-        <a class="dev-link" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank">
-            <div><i class="fab fa-snapchat fa-lg"></i> Snapchat</div>
+
+        <a class="dev-link" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank" rel="noopener noreferrer">
+            <div><i class="fab fa-snapchat"></i> Snapchat</div>
             <i class="fas fa-chevron-right arrow"></i>
         </a>
+
     </div>
+
+    <div class="footer">
+        DESIGNED BY <span>MUHAMAD XALID</span> © 2026
+    </div>
+
 </div>
 
 </body>
