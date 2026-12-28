@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhamad Xalid | Gaming Profile</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800;1,900&family=Inter:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -17,341 +17,183 @@
 
 body {
     min-height: 100vh;
-    background: #030508;
+    background: #05070b;
     font-family: 'Inter', sans-serif;
-    color: #fff;
+    color: white;
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding: 14px 10px;
-    overflow-x: hidden;
+    padding: 20px 12px;
 }
 
 .card {
-    position: relative;
     width: 100%;
     max-width: 430px;
-    padding: 24px 20px;
-    border-radius: 24px;
-    background:
-        radial-gradient(circle at 0% 35%, rgba(0,102,255,.45), transparent 44%),
-        radial-gradient(circle at 100% 35%, rgba(16,185,16,.40), transparent 44%),
-        linear-gradient(180deg,#070a10,#05070a 58%,#020305);
-    box-shadow: 0 20px 55px rgba(0,0,0,.9);
-    border: 1px solid rgba(255,255,255,.08);
-    overflow: hidden;
+    padding: 25px 20px;
+    border-radius: 25px;
     text-align: center;
+    background:
+        radial-gradient(circle at top left, #09234d, transparent 45%),
+        radial-gradient(circle at top right, #103b17, transparent 45%),
+        linear-gradient(180deg, #080c14, #030406);
+    border: 1px solid #242b38;
+    box-shadow: 0 0 30px #000;
+    overflow: hidden;
 }
 
 /* GAMING HERO */
 
 .hero {
     position: relative;
-    height: 195px;
+    height: 180px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    margin-bottom: 18px;
+    justify-content: center;
+    margin-bottom: 20px;
 }
 
-.console-img {
+.console {
     position: absolute;
-    bottom: 8px;
     width: 100px;
-    height: 145px;
+    height: 140px;
     object-fit: contain;
-    pointer-events: none;
-    z-index: 1;
+    opacity: 0.9;
 }
 
-.console-ps {
-    left: -8px;
-    filter: drop-shadow(0 0 12px rgba(0,112,255,.5));
+.ps5 {
+    left: 0;
+    filter: drop-shadow(0 0 12px #1675ff);
 }
 
-.console-xbox {
-    right: -8px;
-    filter: drop-shadow(0 0 12px rgba(16,220,16,.4));
+.xbox {
+    right: 0;
+    filter: drop-shadow(0 0 12px #27df30);
 }
-
-.avatar-wrap {
-    position: relative;
-    z-index: 3;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 150px;
-}
-
-/* CROWN */
-
-.crown {
-    width: 58px;
-    height: 30px;
-    margin-bottom: 5px;
-    display: block;
-}
-
-/* PROFILE IMAGE */
 
 .avatar {
-    display: block;
-    width: 132px;
-    height: 132px;
-    min-width: 132px;
+    width: 135px;
+    height: 135px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center center;
-    border: 4px solid #fff;
-    background: #111;
-    box-shadow: 0 8px 20px rgba(0,0,0,.8);
+    object-position: center 25%;
+    border: 5px solid white;
+    background: #222;
+    box-shadow:
+        0 0 20px rgba(255,255,255,0.3),
+        0 0 35px rgba(0,100,255,0.25);
+    display: block;
 }
 
 /* NAME */
 
-.name-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    position: relative;
-    z-index: 2;
-}
-
-.name-row .line {
-    flex: 1;
-    height: 2px;
-    background: linear-gradient(90deg,transparent,#ddd);
-}
-
-.name-row .line.right {
-    background: linear-gradient(90deg,#ddd,transparent);
-}
-
 h1 {
-    font-family: 'Barlow Condensed',sans-serif;
-    font-size: 32px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 34px;
     font-weight: 900;
-    font-style: italic;
+    color: #fff;
     letter-spacing: 1px;
-    line-height: 1;
-    color: #f4f6f9;
-    white-space: nowrap;
+    text-shadow: 0 0 12px #1877f2;
 }
 
 .subtitle {
-    font-family: 'Barlow Condensed',sans-serif;
-    font-size: 13px;
-    font-weight: 700;
-    font-style: italic;
+    font-size: 11px;
+    color: #aeb8c8;
     letter-spacing: 2px;
-    color: #d0d5dd;
-    margin: 12px 0 20px;
+    margin: 10px 0 25px;
 }
 
-/* LINKS */
+/* GAMING BUTTONS */
+
+.platforms {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.platform {
+    flex: 1;
+    padding: 14px 5px;
+    border-radius: 13px;
+    font-size: 14px;
+    font-weight: bold;
+    background: #10151e;
+}
+
+.playstation {
+    color: #4094ff;
+    border: 1px solid #1675ff;
+    box-shadow: 0 0 12px #10264d;
+}
+
+.xbox-btn {
+    color: #42e044;
+    border: 1px solid #27bb27;
+    box-shadow: 0 0 12px #163c16;
+}
+
+/* SOCIAL LINKS */
 
 .links {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    max-width: 310px;
-    margin: 0 auto;
-    position: relative;
-    z-index: 2;
+    gap: 12px;
 }
 
 .link {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding: 16px 18px;
+    background: linear-gradient(180deg, #1b2029, #090b10);
+    color: white;
     text-decoration: none;
-    color: #fff;
-    font-weight: 700;
     font-size: 16px;
-    padding: 7px 16px 7px 12px;
-    min-height: 48px;
-    border-radius: 50px;
-    background: linear-gradient(180deg,#1b1e24,#090b0f);
-    border-top: 1px solid rgba(255,255,255,.14);
-    border-bottom: 1px solid rgba(255,255,255,.08);
-    box-shadow: 0 4px 12px rgba(0,0,0,.72);
-    transition: transform .2s ease,filter .2s ease;
+    font-weight: bold;
+    border-radius: 15px;
+    border: 1px solid #343a46;
+    transition: 0.25s;
 }
 
 .link:hover {
-    transform: translateY(-2px) scale(1.02);
-    filter: brightness(1.15);
+    transform: translateY(-3px);
+    filter: brightness(1.3);
 }
 
-.link-left {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-.icon-box {
-    width: 31px;
-    height: 31px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-}
-
-.icon-box svg {
-    width: 19px;
-    height: 19px;
-}
+.fb { border-left: 4px solid #1877f2; }
+.wa { border-left: 4px solid #25d366; }
+.tg { border-left: 4px solid #2aabee; }
+.vb { border-left: 4px solid #7360f2; }
+.tt { border-left: 4px solid white; }
+.yt { border-left: 4px solid red; }
+.sc { border-left: 4px solid yellow; }
 
 .arrow {
     font-size: 24px;
-    font-weight: 700;
-    color: #fff;
-    line-height: 1;
-}
-
-/* SOCIAL COLORS */
-
-.fb {
-    border-left: 4px solid #1877f2;
-    border-right: 4px solid #1877f2;
-}
-.fb .icon-box { background: #1877f2; }
-
-.wa {
-    border-left: 4px solid #25d366;
-    border-right: 4px solid #25d366;
-}
-.wa .icon-box { background: #25d366; }
-
-.tg {
-    border-left: 4px solid #2aabee;
-    border-right: 4px solid #2aabee;
-}
-.tg .icon-box { background: #2aabee; }
-
-.vb {
-    border-left: 4px solid #7360f2;
-    border-right: 4px solid #7360f2;
-}
-.vb .icon-box {
-    background: #7360f2;
-    border-radius: 9px;
-}
-
-.tt {
-    border-left: 4px solid #fff;
-    border-right: 4px solid #fff;
-}
-.tt .icon-box {
-    background: #000;
-    border: 1px solid #444;
-}
-
-.yt {
-    border-left: 4px solid #f00;
-    border-right: 4px solid #f00;
-}
-.yt .icon-box {
-    background: #f00;
-    border-radius: 8px;
-}
-
-.sc {
-    border-left: 4px solid #fffc00;
-    border-right: 4px solid #fffc00;
-}
-.sc .icon-box {
-    background: #fffc00;
-    border-radius: 8px;
+    color: #aaa;
 }
 
 /* FOOTER */
 
-.footer-area {
-    margin-top: 22px;
-    position: relative;
-    z-index: 2;
+.footer {
+    margin-top: 28px;
+    color: #8d96a5;
+    font-size: 10px;
+    letter-spacing: 2px;
 }
 
-.game-on-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    max-width: 240px;
-    margin: 0 auto 8px;
+.game-on {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 23px;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 10px;
+    text-shadow: 0 0 12px #1877f2;
 }
 
-.game-on-row .line {
-    flex: 1;
-    height: 1.5px;
-    background: linear-gradient(90deg,transparent,#ddd);
-}
-
-.game-on-row .line.right {
-    background: linear-gradient(90deg,#ddd,transparent);
-}
-
-.game-on-text {
-    font-family: 'Barlow Condensed',sans-serif;
-    font-size: 14px;
-    font-weight: 800;
-    font-style: italic;
-    letter-spacing: 3px;
-    color: #f0f2f5;
-}
-
-.gamepad-icon {
-    width: 38px;
-    height: 22px;
-    fill: #e2e6ec;
-    margin-bottom: 5px;
-}
-
-.copyright {
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: #a4abb6;
-    font-weight: 600;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 400px) {
-    .card {
-        padding: 20px 14px;
-    }
-
-    .hero {
-        height: 175px;
-    }
-
-    .avatar {
-        width: 118px;
-        height: 118px;
-        min-width: 118px;
-    }
-
-    .avatar-wrap {
-        width: 130px;
-    }
-
-    .console-img {
-        width: 82px;
-        height: 120px;
-    }
-
-    h1 {
-        font-size: 27px;
-    }
-
-    .links {
-        max-width: 100%;
-    }
+@media(max-width:380px) {
+    h1 { font-size: 28px; }
+    .avatar { width: 115px; height: 115px; }
+    .console { width: 80px; }
+    .link { font-size: 14px; }
 }
 </style>
 </head>
@@ -362,129 +204,83 @@ h1 {
 
     <div class="hero">
 
-        <img src="./ps5.png" class="console-img console-ps" alt="PS5">
+        <img src="./ps5.png" class="console ps5"
+        alt="PlayStation 5"
+        onerror="this.style.display='none'">
 
-        <div class="avatar-wrap">
+        <img src="./fam.png" class="avatar"
+        alt="Muhamad Xalid">
 
-            <svg class="crown" viewBox="0 0 64 36">
-                <defs>
-                    <linearGradient id="crownGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stop-color="#fff"/>
-                        <stop offset="100%" stop-color="#b8bec9"/>
-                    </linearGradient>
-                </defs>
-                <path fill="url(#crownGrad)" d="M4 30L10 10L22 20L32 4L42 20L54 10L60 30H4Z"/>
-                <circle fill="url(#crownGrad)" cx="8" cy="8" r="2.8"/>
-                <circle fill="url(#crownGrad)" cx="32" cy="3" r="3"/>
-                <circle fill="url(#crownGrad)" cx="56" cy="8" r="2.8"/>
-                <rect fill="url(#crownGrad)" x="8" y="32" width="48" height="3" rx="1.5"/>
-            </svg>
+        <img src="./xbox.png" class="console xbox"
+        alt="Xbox"
+        onerror="this.style.display='none'">
 
-            <img src="./me.png" class="avatar" alt="Profile Photo"
-                 onerror="this.style.display='none'">
+    </div>
 
+    <h1>MUHAMAD XALID</h1>
+
+    <div class="subtitle">
+        GAMING PROFILE // SOCIAL LINKS
+    </div>
+
+    <div class="platforms">
+        <div class="platform playstation">
+            🎮 PLAYSTATION
         </div>
 
-        <img src="./xbox.png" class="console-img console-xbox" alt="Xbox">
-
+        <div class="platform xbox-btn">
+            🎮 XBOX
+        </div>
     </div>
-
-    <div class="name-row">
-        <div class="line"></div>
-        <h1>Muhamad Xalid</h1>
-        <div class="line right"></div>
-    </div>
-
-    <div class="subtitle">GAMING PROFILE // SOCIAL LINKS</div>
 
     <div class="links">
 
-        <a class="link fb" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank" rel="noopener">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
-                </div>
-                Facebook
-            </div>
-            <span class="arrow">›</span>
+        <a class="link fb"
+        href="https://www.facebook.com/share/18Wpzeyend/"
+        target="_blank">
+        Facebook <span class="arrow">➜</span>
         </a>
 
-        <a class="link wa" href="https://wa.me/9647503135235" target="_blank" rel="noopener">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.25.7-1.44 1.34-1.99 1.41-.51.07-1.17.1-1.88-.12-.44-.14-1-.33-1.71-.64-3.01-1.3-4.97-4.35-5.12-4.55-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
-                </div>
-                WhatsApp
-            </div>
-            <span class="arrow">›</span>
+        <a class="link wa"
+        href="https://wa.me/9647503135235"
+        target="_blank">
+        WhatsApp <span class="arrow">➜</span>
         </a>
 
-        <a class="link tg" href="https://t.me/Muhamadxalid0" target="_blank" rel="noopener">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
-                </div>
-                Telegram
-            </div>
-            <span class="arrow">›</span>
+        <a class="link tg"
+        href="https://t.me/Muhamadxalid0"
+        target="_blank">
+        Telegram <span class="arrow">➜</span>
         </a>
 
-        <a class="link vb" href="viber://add?number=9647503135235">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M19.3 4.7C17.5 3 15 2.1 12 2.1c-5.4 0-9.6 3.7-9.6 8.6 0 2.7 1.3 5.1 3.4 6.7V21l3.3-1.8c.9.2 1.9.4 2.9.4 5.4 0 9.6-3.7 9.6-8.6 0-2.5-.9-4.7-2.3-6.3zm-3.2 9.4c-.3.8-1.4 1.4-2 1.5-.5.1-1.2.1-3.8-1-3.2-1.3-5.2-4.6-5.4-4.8-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4-.1.7.5.3.6.9 2.1 1 2.3.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.4-.5.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1.8-.2 1.4z"/></svg>
-                </div>
-                Viber
-            </div>
-            <span class="arrow">›</span>
+        <a class="link vb"
+        href="viber://add?number=9647503135235">
+        Viber <span class="arrow">➜</span>
         </a>
 
-        <a class="link tt" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank" rel="noopener">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-                </div>
-                TikTok
-            </div>
-            <span class="arrow">›</span>
+        <a class="link tt"
+        href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox"
+        target="_blank">
+        TikTok <span class="arrow">➜</span>
         </a>
 
-        <a class="link yt" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank" rel="noopener">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-                YouTube
-            </div>
-            <span class="arrow">›</span>
+        <a class="link yt"
+        href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn"
+        target="_blank">
+        YouTube <span class="arrow">➜</span>
         </a>
 
-        <a class="link sc" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank" rel="noopener">
-            <div class="link-left">
-                <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#000"><path d="M12 2.5c-2.6 0-4.6 2-4.6 4.7v2.4c-.5.2-1.1.3-1.5.1-.4-.2-.9-.1-1 .3-.1.4.2.9.8 1.2.4.2.7.4.5.9-.5 1.4-1.6 2.3-2.9 2.7-.3.1-.5.4-.4.7.1.3.4.5.9.6.8.1 1.4.4 1.6 1 .2.5.6.7 1.1.6.7-.1 1.4 0 2 .3.8.5 2 .9 3.5.9s2.7-.4 3.5-.9c.6-.3 1.3-.4 2-.3.5.1.9-.1 1.1-.6.2-.6.8-.9 1.6-1 .5-.1.8-.3.9-.6.1-.3-.1-.6-.4-.7-1.3-.4-2.4-1.3-2.9-2.7-.2-.5.1-.7.5-.9.6-.3.9-.8.8-1.2-.1-.4-.6-.5-1-.3-.4.2-1 .1-1.5-.1V7.2c0-2.7-2-4.7-4.6-4.7z"/></svg>
-                </div>
-                Snapchat
-            </div>
-            <span class="arrow">›</span>
+        <a class="link sc"
+        href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB"
+        target="_blank">
+        Snapchat <span class="arrow">➜</span>
         </a>
 
     </div>
 
-    <div class="footer-area">
-        <div class="game-on-row">
-            <div class="line"></div>
-            <div class="game-on-text">GAME ON</div>
-            <div class="line right"></div>
-        </div>
-
-        <svg class="gamepad-icon" viewBox="0 0 64 38">
-            <path d="M46 6H18C9.2 6 2 13.2 2 22c0 6.2 3.6 11.6 8.8 14.1 2.2 1.1 4.9.3 6.2-1.8L21 28h22l4 6.3c1.3 2.1 4 2.9 6.2 1.8C58.4 33.6 62 28.2 62 22c0-8.8-7.2-16-16-16zM22 21h-4v4h-4v-4h-4v-4h4v-4h4v4h4v4zm20 1a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5zm7-4a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
-        </svg>
-
-        <div class="copyright">
-            SYSTEM DESIGNED BY MUHAMAD XALID © 2026
-        </div>
+    <div class="footer">
+        <div class="game-on">🎮 GAME ON 🎮</div>
+        SYSTEM DESIGNED BY MUHAMAD XALID © 2026
     </div>
 
 </div>
