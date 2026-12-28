@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhamad Xalid | Gaming Profile</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800;1,900&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 <style>
 * {
@@ -28,35 +28,34 @@ body {
 .card {
     width: 100%;
     max-width: 430px;
-    padding: 25px 20px;
+    padding: 30px 20px 28px;
     border-radius: 25px;
     text-align: center;
     background:
-        radial-gradient(circle at top left, #09234d, transparent 45%),
-        radial-gradient(circle at top right, #103b17, transparent 45%),
-        linear-gradient(180deg, #080c14, #030406);
+        radial-gradient(circle at 0% 25%, #072b66 0%, transparent 48%),
+        radial-gradient(circle at 100% 25%, #0b4a13 0%, transparent 48%),
+        linear-gradient(180deg, #06090f 0%, #030406 100%);
     border: 1px solid #242b38;
-    box-shadow: 0 0 30px #000;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
     overflow: hidden;
 }
 
 /* GAMING HERO */
-
 .hero {
     position: relative;
-    height: 180px;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
+    min-height: 165px;
 }
 
 .console {
     position: absolute;
-    width: 100px;
-    height: 140px;
+    width: 90px;
+    height: 120px;
     object-fit: contain;
-    opacity: 0.9;
+    opacity: 0.92;
 }
 
 .ps5 {
@@ -69,112 +68,141 @@ body {
     filter: drop-shadow(0 0 12px #27df30);
 }
 
+.avatar-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+}
+
+.crown {
+    font-size: 32px;
+    color: #e6ecf5;
+    margin-bottom: -4px;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.35));
+}
+
 .avatar {
-    width: 135px;
-    height: 135px;
+    width: 130px;
+    height: 130px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center 25%;
-    border: 5px solid white;
-    background: #222;
+    border: 4px solid rgba(255, 255, 255, 0.9);
+    background: transparent;
     box-shadow:
-        0 0 20px rgba(255,255,255,0.3),
-        0 0 35px rgba(0,100,255,0.25);
+        0 0 20px rgba(255, 255, 255, 0.25),
+        0 0 35px rgba(0, 100, 255, 0.25);
     display: block;
 }
 
-/* NAME */
+/* NAME WITH LINES */
+.name-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.name-row::before,
+.name-row::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.55);
+}
 
 h1 {
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: 34px;
+    font-size: 36px;
     font-weight: 900;
-    color: #fff;
-    letter-spacing: 1px;
-    text-shadow: 0 0 12px #1877f2;
+    font-style: italic;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
 }
 
 .subtitle {
-    font-size: 11px;
-    color: #aeb8c8;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    font-style: italic;
+    color: #b7c2d2;
     letter-spacing: 2px;
-    margin: 10px 0 25px;
-}
-
-/* GAMING BUTTONS */
-
-.platforms {
-    display: flex;
-    gap: 12px;
-    margin-bottom: 25px;
-}
-
-.platform {
-    flex: 1;
-    padding: 14px 5px;
-    border-radius: 13px;
-    font-size: 14px;
-    font-weight: bold;
-    background: #10151e;
-}
-
-.playstation {
-    color: #4094ff;
-    border: 1px solid #1675ff;
-    box-shadow: 0 0 12px #10264d;
-}
-
-.xbox-btn {
-    color: #42e044;
-    border: 1px solid #27bb27;
-    box-shadow: 0 0 12px #163c16;
+    margin: 10px 0 24px;
 }
 
 /* SOCIAL LINKS */
-
 .links {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 14px;
 }
 
 .link {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 16px 18px;
-    background: linear-gradient(180deg, #1b2029, #090b10);
+    padding: 9px 18px 9px 10px;
+    background: linear-gradient(180deg, #1b2029 0%, #090b10 100%);
     color: white;
     text-decoration: none;
-    font-size: 16px;
-    font-weight: bold;
-    border-radius: 15px;
-    border: 1px solid #343a46;
-    transition: 0.25s;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 999px;
+    border-top: 1px solid #2b313d;
+    border-bottom: 1px solid #2b313d;
+    border-left: 6px solid var(--accent);
+    border-right: 6px solid var(--accent);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s ease, filter 0.2s ease;
 }
 
 .link:hover {
-    transform: translateY(-3px);
-    filter: brightness(1.3);
+    transform: translateY(-2px);
+    filter: brightness(1.18);
 }
 
-.fb { border-left: 4px solid #1877f2; }
-.wa { border-left: 4px solid #25d366; }
-.tg { border-left: 4px solid #2aabee; }
-.vb { border-left: 4px solid #7360f2; }
-.tt { border-left: 4px solid white; }
-.yt { border-left: 4px solid red; }
-.sc { border-left: 4px solid yellow; }
+.link-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    flex-shrink: 0;
+}
 
 .arrow {
-    font-size: 24px;
-    color: #aaa;
+    font-size: 18px;
+    color: #ffffff;
 }
 
-/* FOOTER */
+/* BRAND COLORS */
+.fb { --accent: #1877f2; }
+.wa { --accent: #25d366; }
+.tg { --accent: #2aabee; }
+.vb { --accent: #7360f2; }
+.tt { --accent: #ffffff; }
+.tt .icon-circle { background: #111111; border: 1px solid #333; color: #ffffff; }
+.yt { --accent: #ff0000; }
+.sc { --accent: #fffc00; }
+.sc .icon-circle { color: #000000; }
 
+/* FOOTER */
 .footer {
-    margin-top: 28px;
+    margin-top: 26px;
     color: #8d96a5;
     font-size: 10px;
     letter-spacing: 2px;
@@ -182,18 +210,18 @@ h1 {
 
 .game-on {
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: 23px;
+    font-size: 22px;
     font-weight: 900;
     color: white;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
     text-shadow: 0 0 12px #1877f2;
 }
 
-@media(max-width:380px) {
-    h1 { font-size: 28px; }
-    .avatar { width: 115px; height: 115px; }
-    .console { width: 80px; }
-    .link { font-size: 14px; }
+@media (max-width: 380px) {
+    h1 { font-size: 30px; }
+    .avatar { width: 112px; height: 112px; }
+    .console { width: 72px; }
+    .link { font-size: 16px; }
 }
 </style>
 </head>
@@ -203,77 +231,80 @@ h1 {
 <div class="card">
 
     <div class="hero">
+        <img src="./ps5.png" class="console ps5" alt="PS5" onerror="this.style.display='none'">
 
-        <img src="./ps5.png" class="console ps5"
-        alt="PlayStation 5"
-        onerror="this.style.display='none'">
+        <div class="avatar-wrap">
+            <i class="fa-solid fa-crown crown"></i>
+            <img src="./fam.png" class="avatar" alt="Muhamad Xalid">
+        </div>
 
-        <img src="./fam.png" class="avatar"
-        alt="Muhamad Xalid">
-
-        <img src="./xbox.png" class="console xbox"
-        alt="Xbox"
-        onerror="this.style.display='none'">
-
+        <img src="./xbox.png" class="console xbox" alt="Xbox" onerror="this.style.display='none'">
     </div>
 
-    <h1>MUHAMAD XALID</h1>
+    <div class="name-row">
+        <h1>Muhamad Xalid</h1>
+    </div>
 
     <div class="subtitle">
         GAMING PROFILE // SOCIAL LINKS
     </div>
 
-    <div class="platforms">
-        <div class="platform playstation">
-            🎮 PLAYSTATION
-        </div>
-
-        <div class="platform xbox-btn">
-            🎮 XBOX
-        </div>
-    </div>
-
     <div class="links">
 
-        <a class="link fb"
-        href="https://www.facebook.com/share/18Wpzeyend/"
-        target="_blank">
-        Facebook <span class="arrow">➜</span>
+        <a class="link fb" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-facebook-f"></i></span>
+                <span>Facebook</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
-        <a class="link wa"
-        href="https://wa.me/9647503135235"
-        target="_blank">
-        WhatsApp <span class="arrow">➜</span>
+        <a class="link wa" href="https://wa.me/9647503135235" target="_blank">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-whatsapp"></i></span>
+                <span>WhatsApp</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
-        <a class="link tg"
-        href="https://t.me/Muhamadxalid0"
-        target="_blank">
-        Telegram <span class="arrow">➜</span>
+        <a class="link tg" href="https://t.me/Muhamadxalid0" target="_blank">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-telegram"></i></span>
+                <span>Telegram</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
-        <a class="link vb"
-        href="viber://add?number=9647503135235">
-        Viber <span class="arrow">➜</span>
+        <a class="link vb" href="viber://add?number=9647503135235">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-viber"></i></span>
+                <span>Viber</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
-        <a class="link tt"
-        href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox"
-        target="_blank">
-        TikTok <span class="arrow">➜</span>
+        <a class="link tt" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-tiktok"></i></span>
+                <span>TikTok</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
-        <a class="link yt"
-        href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn"
-        target="_blank">
-        YouTube <span class="arrow">➜</span>
+        <a class="link yt" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-youtube"></i></span>
+                <span>YouTube</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
-        <a class="link sc"
-        href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB"
-        target="_blank">
-        Snapchat <span class="arrow">➜</span>
+        <a class="link sc" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank">
+            <div class="link-left">
+                <span class="icon-circle"><i class="fa-brands fa-snapchat"></i></span>
+                <span>Snapchat</span>
+            </div>
+            <i class="fa-solid fa-chevron-right arrow"></i>
         </a>
 
     </div>
