@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Muhamad Xalid | Gaming Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -16,197 +15,250 @@
 
 body {
     min-height: 100vh;
-    font-family: Arial, sans-serif;
+    font-family: 'Rajdhani', sans-serif;
     color: white;
-
-    background:
-        linear-gradient(
-            180deg,
-            rgba(3,8,18,0.75),
-            rgba(0,0,0,0.96)
-        ),
-        radial-gradient(
-            circle at top left,
-            #153d83,
-            transparent 45%
-        ),
-        radial-gradient(
-            circle at top right,
-            #164b26,
-            transparent 45%
-        ),
-        #050505;
-
+    background-color: #04060a;
+    background-image: 
+        linear-gradient(rgba(0, 112, 209, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(16, 124, 16, 0.08) 1px, transparent 1px),
+        radial-gradient(circle at 15% 15%, rgba(0, 112, 209, 0.35), transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(16, 124, 16, 0.35), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(10, 15, 25, 0.9), #04060a);
+    background-size: 35px 35px, 35px 35px, 100% 100%, 100% 100%, 100% 100%;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 25px 15px;
+    overflow-x: hidden;
 }
 
 .profile {
     width: 100%;
-    max-width: 430px;
+    max-width: 440px;
     text-align: center;
-    padding: 30px 20px;
+    padding: 35px 22px;
+    background: rgba(10, 14, 22, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    box-shadow: 
+        0 20px 50px rgba(0, 0, 0, 0.85),
+        inset 0 0 25px rgba(0, 112, 209, 0.08),
+        inset 0 0 25px rgba(16, 124, 16, 0.08);
+    position: relative;
+}
 
-    background: rgba(12,15,20,0.94);
-
-    border: 1px solid #292929;
-    border-radius: 22px;
-
-    box-shadow: 0 15px 45px rgba(0,0,0,0.7);
+/* Top Glowing Accent Bar (PS Blue to Xbox Green) */
+.profile::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65%;
+    height: 3px;
+    background: linear-gradient(90deg, #0070d1, #ffffff, #107c10);
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 0 15px rgba(0, 112, 209, 0.8), 0 0 15px rgba(16, 124, 16, 0.8);
 }
 
 /* PROFILE PHOTO */
+.avatar-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 18px;
+}
 
 .avatar {
     width: 135px;
     height: 135px;
-
     border-radius: 50%;
     object-fit: cover;
-
-    border: 4px solid #d8d8d8;
-
-    box-shadow: 0 0 20px rgba(255,255,255,0.12);
-
-    margin-bottom: 20px;
+    padding: 4px;
+    background: linear-gradient(135deg, #0070d1, #1a1f2c, #107c10);
+    box-shadow: 
+        -6px 0 22px rgba(0, 112, 209, 0.45),
+        6px 0 22px rgba(16, 124, 16, 0.45);
 }
 
 /* NAME */
-
 h1 {
-    font-size: 27px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
     font-weight: 900;
-    letter-spacing: 2px;
-
-    margin-bottom: 12px;
-
-    text-shadow: 2px 3px 5px black;
+    letter-spacing: 2.5px;
+    margin-bottom: 6px;
+    background: linear-gradient(90deg, #6bb5ff, #ffffff, #7ce868);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
 }
 
 .subtitle {
-    font-size: 12px;
-    letter-spacing: 2px;
-
-    color: #bcbcbc;
-
-    margin-bottom: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #9ba8bd;
+    margin-bottom: 24px;
+    text-transform: uppercase;
 }
 
-/* GAMING CONSOLES */
-
+/* GAMING CONSOLES (PS5 & XBOX) */
 .consoles {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-
-    margin-bottom: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 26px;
 }
 
 .console {
-    padding: 10px 18px;
-
-    background: #151515;
-
-    border-radius: 10px;
-    border: 1px solid #333;
-
-    font-size: 13px;
-    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 10px;
+    border-radius: 14px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    transition: 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
 
+.console svg {
+    width: 34px;
+    height: 34px;
+    transition: 0.3s ease;
+}
+
+/* PlayStation 5 Card */
 .ps {
-    color: #80aaff;
-    border-color: #2857a5;
+    background: linear-gradient(145deg, rgba(0, 67, 156, 0.35), rgba(8, 18, 38, 0.9));
+    border: 1px solid rgba(0, 112, 209, 0.6);
+    color: #7cc0ff;
+    box-shadow: 0 0 15px rgba(0, 112, 209, 0.15);
 }
 
+.ps svg {
+    fill: #7cc0ff;
+    filter: drop-shadow(0 0 8px rgba(0, 112, 209, 0.8));
+}
+
+.ps:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 112, 209, 0.45);
+    border-color: #4da6ff;
+}
+
+/* Xbox Card */
 .xbox {
-    color: #8ce77b;
-    border-color: #327c2c;
+    background: linear-gradient(145deg, rgba(16, 124, 16, 0.35), rgba(8, 24, 12, 0.9));
+    border: 1px solid rgba(16, 124, 16, 0.6);
+    color: #82f06d;
+    box-shadow: 0 0 15px rgba(16, 124, 16, 0.15);
+}
+
+.xbox svg {
+    fill: #82f06d;
+    filter: drop-shadow(0 0 8px rgba(16, 124, 16, 0.8));
+}
+
+.xbox:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(16, 124, 16, 0.45);
+    border-color: #5ee645;
 }
 
 /* SOCIAL LINKS */
-
 .links {
     display: flex;
     flex-direction: column;
-    gap: 13px;
+    gap: 12px;
 }
 
 .link {
     text-decoration: none;
-    color: white;
-
-    font-weight: bold;
-    font-size: 15px;
-
-    padding: 16px 18px;
-
+    color: #f0f4f8;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 1px;
+    padding: 15px 20px;
     border-radius: 12px;
-
-    background: linear-gradient(
-        120deg,
-        #111111,
-        #1c1c1c
-    );
-
-    border: 1px solid #303030;
-
+    background: rgba(20, 26, 38, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.08);
     display: flex;
     justify-content: space-between;
     align-items: center;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
 
-    transition: 0.25s;
+.link::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background: linear-gradient(180deg, #0070d1, #107c10);
+    opacity: 0;
+    transition: 0.25s ease;
 }
 
 .link span {
-    color: #aaa;
-    font-size: 20px;
+    color: #7cc0ff;
+    font-size: 18px;
+    transition: 0.25s ease;
 }
 
 .link:hover {
-    transform: translateY(-3px);
-
-    background: #252525;
-
-    border-color: #777;
-
-    box-shadow: 0 5px 18px rgba(255,255,255,0.08);
+    transform: translateX(4px);
+    background: rgba(28, 36, 52, 0.95);
+    border-color: rgba(124, 192, 255, 0.4);
+    box-shadow: 0 5px 20px rgba(0, 112, 209, 0.2);
 }
 
-/* TIKTOK */
+.link:hover::before {
+    opacity: 1;
+}
 
+.link:hover span {
+    color: #82f06d;
+    transform: translateX(4px);
+}
+
+/* TIKTOK SPECIAL */
 .tiktok {
-    background: #000;
-    border: 1px solid #444;
+    border-color: rgba(255, 0, 80, 0.35);
+    background: rgba(10, 10, 12, 0.95);
 }
 
 .tiktok:hover {
-    background: #151515;
-    border-color: white;
+    border-color: #00f2ea;
+    box-shadow: -3px 0 12px rgba(0, 242, 234, 0.35), 3px 0 12px rgba(255, 0, 80, 0.35);
 }
 
 /* FOOTER */
-
 .footer {
     margin-top: 28px;
-
-    color: #777;
-
-    font-size: 10px;
-    letter-spacing: 1.5px;
+    color: #6b788e;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
 }
 
 @media (max-width: 480px) {
     .profile {
-        padding: 25px 16px;
+        padding: 30px 16px;
     }
-
     h1 {
-        font-size: 23px;
+        font-size: 21px;
     }
-
     .avatar {
         width: 120px;
         height: 120px;
@@ -219,7 +271,9 @@ h1 {
 
 <div class="profile">
 
-    <img src="me.png" class="avatar" alt="Muhamad Xalid">
+    <div class="avatar-container">
+        <img src="me.png" class="avatar" alt="Muhamad Xalid">
+    </div>
 
     <h1>MUHAMAD XALID</h1>
 
@@ -227,18 +281,28 @@ h1 {
         GAMING PROFILE // SOCIAL LINKS
     </div>
 
+    <!-- CONSOLE CARDS WITH REAL PS5 & XBOX LOGOS -->
     <div class="consoles">
 
         <div class="console ps">
-            🎮 PLAYSTATION
+            <!-- PlayStation Logo SVG -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8.985 2.596v17.548l3.915 1.261V6.688c0-.69.304-1.151.794-.991.636.181.76.814.76 1.505v5.876c2.441 1.193 4.362-.002 4.362-3.153 0-3.237-1.126-4.675-4.438-5.827-1.307-.448-3.728-1.186-5.393-1.502zm4.656 16.242l6.296-2.275c.715-.258.826-.625.246-.818-.586-.192-1.637-.139-2.357.123l-4.205 1.504v-2.382l.24-.085s1.201-.42 2.913-.615c1.696-.18 3.785.03 5.437.661 1.848.601 2.04 1.472 1.576 2.072-.465.6-1.622 1.036-1.622 1.036l-8.544 3.107V18.84zM1.807 18.6c-1.9-.545-2.214-1.668-1.352-2.32.801-.586 2.16-1.052 2.16-1.052l5.616-2.013v2.313L4.205 16.95c-.705.271-.825.632-.239.826.586.195 1.637.15 2.343-.12L8.23 16.95v2.074c-.12.03-.256.044-.39.073-1.939.331-3.995.196-6.033-.497z"/>
+            </svg>
+            <span>PS5</span>
         </div>
 
         <div class="console xbox">
-            🎮 XBOX
+            <!-- Xbox Logo SVG -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4.102 21.033C6.211 22.881 8.977 24 12 24c3.026 0 5.789-1.119 7.902-2.967 1.877-1.912-4.316-8.709-7.902-11.417-3.582 2.708-9.779 9.505-7.898 11.417zm11.16-14.406c2.5 2.961 7.484 10.313 6.076 12.912C23.002 17.48 24 14.861 24 12.004c0-3.34-1.365-6.362-3.57-8.536 0 0-.027-.022-.082-.042-.063-.022-.152-.045-.281-.045-.592 0-1.985.434-4.805 3.246zM3.654 3.426c-.057.02-.082.041-.086.042C1.365 5.642 0 8.664 0 12.004c0 2.854.998 5.473 2.661 7.533-1.401-2.599 3.579-9.951 6.08-12.91-2.82-2.813-4.216-3.245-4.806-3.245-.131 0-.223.021-.281.044zm8.347-.838c-1.805 0-4.289-1.084-6.06-1.804C7.547.277 9.726 0 12 0c2.275 0 4.453.277 6.06.784-1.771.72-4.254 1.804-6.059 1.804z"/>
+            </svg>
+            <span>XBOX</span>
         </div>
 
     </div>
 
+    <!-- SOCIAL LINKS -->
     <div class="links">
 
         <a class="link" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank">
@@ -279,3 +343,4 @@ h1 {
 
 </body>
 </html>
+سوپاس 
