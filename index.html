@@ -1,23 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhamad Xalid | Gaming Profile</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800;1,900&family=Inter:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
-.avatar-wrap {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     min-height: 100vh;
-    background-color: #030508;
+    background: #030508;
     font-family: 'Inter', sans-serif;
     color: #fff;
     display: flex;
@@ -31,76 +31,85 @@ body {
     position: relative;
     width: 100%;
     max-width: 430px;
-    padding: 18px 20px 18px;
+    padding: 24px 20px;
     border-radius: 24px;
     background:
-        radial-gradient(circle at 0% 35%, rgba(0, 102, 255, 0.52), transparent 44%),
-        radial-gradient(circle at 100% 35%, rgba(16, 185, 16, 0.44), transparent 44%),
-        radial-gradient(circle at 0% 85%, rgba(0, 102, 255, 0.35), transparent 34%),
-        radial-gradient(circle at 100% 85%, rgba(16, 185, 16, 0.35), transparent 34%),
-        linear-gradient(180deg, #070a10 0%, #05070a 58%, #020305 100%);
-    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.9);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+        radial-gradient(circle at 0% 35%, rgba(0,102,255,.45), transparent 44%),
+        radial-gradient(circle at 100% 35%, rgba(16,185,16,.40), transparent 44%),
+        linear-gradient(180deg,#070a10,#05070a 58%,#020305);
+    box-shadow: 0 20px 55px rgba(0,0,0,.9);
+    border: 1px solid rgba(255,255,255,.08);
     overflow: hidden;
     text-align: center;
 }
 
-/* TOP HERO AREA */
+/* GAMING HERO */
+
 .hero {
     position: relative;
-    height: 162px;
+    height: 195px;
     display: flex;
     justify-content: center;
-    align-items: flex-end;
-    margin-bottom: 8px;
+    align-items: center;
+    margin-bottom: 18px;
 }
 
 .console-img {
     position: absolute;
-    bottom: 2px;
-    width: 118px;
-    height: auto;
+    bottom: 8px;
+    width: 100px;
+    height: 145px;
     object-fit: contain;
     pointer-events: none;
     z-index: 1;
 }
 
 .console-ps {
-    left: -14px;
-    filter: drop-shadow(0 0 16px rgba(0, 112, 255, 0.65));
+    left: -8px;
+    filter: drop-shadow(0 0 12px rgba(0,112,255,.5));
 }
 
 .console-xbox {
-    right: -14px;
-    filter: drop-shadow(0 0 16px rgba(16, 220, 16, 0.55));
+    right: -8px;
+    filter: drop-shadow(0 0 12px rgba(16,220,16,.4));
 }
 
 .avatar-wrap {
     position: relative;
-    z-index: 2;
+    z-index: 3;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    width: 150px;
 }
+
+/* CROWN */
 
 .crown {
     width: 58px;
     height: 30px;
-    margin-bottom: -4px;
-    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.45));
+    margin-bottom: 5px;
+    display: block;
 }
+
+/* PROFILE IMAGE */
 
 .avatar {
+    display: block;
     width: 132px;
     height: 132px;
+    min-width: 132px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid #ffffff;
-    box-shadow: 0 0 22px rgba(255, 255, 255, 0.22), 0 8px 20px rgba(0, 0, 0, 0.8);
+    object-position: center center;
+    border: 4px solid #fff;
     background: #111;
+    box-shadow: 0 8px 20px rgba(0,0,0,.8);
 }
 
-/* NAME & SUBTITLE */
+/* NAME */
+
 .name-row {
     display: flex;
     align-items: center;
@@ -113,42 +122,40 @@ body {
 .name-row .line {
     flex: 1;
     height: 2px;
-    background: linear-gradient(90deg, transparent, #dcdcdc);
+    background: linear-gradient(90deg,transparent,#ddd);
 }
 
 .name-row .line.right {
-    background: linear-gradient(90deg, #dcdcdc, transparent);
+    background: linear-gradient(90deg,#ddd,transparent);
 }
 
 h1 {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Barlow Condensed',sans-serif;
     font-size: 32px;
     font-weight: 900;
     font-style: italic;
     letter-spacing: 1px;
     line-height: 1;
     color: #f4f6f9;
-    text-transform: none;
-    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9);
     white-space: nowrap;
 }
 
 .subtitle {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Barlow Condensed',sans-serif;
     font-size: 13px;
     font-weight: 700;
     font-style: italic;
     letter-spacing: 2px;
     color: #d0d5dd;
-    margin: 4px 0 14px;
-    text-transform: uppercase;
+    margin: 12px 0 20px;
 }
 
-/* SOCIAL LINKS (COMPACT) */
+/* LINKS */
+
 .links {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 10px;
     max-width: 310px;
     margin: 0 auto;
     position: relative;
@@ -160,16 +167,17 @@ h1 {
     align-items: center;
     justify-content: space-between;
     text-decoration: none;
-    color: #ffffff;
+    color: #fff;
     font-weight: 700;
     font-size: 16px;
-    padding: 6px 16px 6px 12px;
+    padding: 7px 16px 7px 12px;
+    min-height: 48px;
     border-radius: 50px;
-    background: linear-gradient(180deg, #1b1e24 0%, #090b0f 100%);
-    border-top: 1.5px solid rgba(255, 255, 255, 0.14);
-    border-bottom: 1.5px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.72);
-    transition: transform 0.2s ease, filter 0.2s ease;
+    background: linear-gradient(180deg,#1b1e24,#090b0f);
+    border-top: 1px solid rgba(255,255,255,.14);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    box-shadow: 0 4px 12px rgba(0,0,0,.72);
+    transition: transform .2s ease,filter .2s ease;
 }
 
 .link:hover {
@@ -199,37 +207,72 @@ h1 {
 }
 
 .arrow {
-    font-size: 19px;
+    font-size: 24px;
     font-weight: 700;
-    color: #ffffff;
+    color: #fff;
     line-height: 1;
 }
 
-/* PLATFORM COLORS */
-.fb { border-left: 4px solid #1877f2; border-right: 4px solid #1877f2; box-shadow: 0 0 10px rgba(24, 119, 242, 0.3); }
+/* SOCIAL COLORS */
+
+.fb {
+    border-left: 4px solid #1877f2;
+    border-right: 4px solid #1877f2;
+}
 .fb .icon-box { background: #1877f2; }
 
-.wa { border-left: 4px solid #25d366; border-right: 4px solid #25d366; box-shadow: 0 0 10px rgba(37, 211, 102, 0.3); }
+.wa {
+    border-left: 4px solid #25d366;
+    border-right: 4px solid #25d366;
+}
 .wa .icon-box { background: #25d366; }
 
-.tg { border-left: 4px solid #2aabee; border-right: 4px solid #2aabee; box-shadow: 0 0 10px rgba(42, 171, 238, 0.3); }
+.tg {
+    border-left: 4px solid #2aabee;
+    border-right: 4px solid #2aabee;
+}
 .tg .icon-box { background: #2aabee; }
 
-.vb { border-left: 4px solid #7360f2; border-right: 4px solid #7360f2; box-shadow: 0 0 10px rgba(115, 96, 242, 0.35); }
-.vb .icon-box { background: #7360f2; border-radius: 9px; }
+.vb {
+    border-left: 4px solid #7360f2;
+    border-right: 4px solid #7360f2;
+}
+.vb .icon-box {
+    background: #7360f2;
+    border-radius: 9px;
+}
 
-.tt { border-left: 4px solid #ffffff; border-right: 4px solid #ffffff; box-shadow: 0 0 10px rgba(255, 255, 255, 0.22); }
-.tt .icon-box { background: #000000; border: 1px solid rgba(255,255,255,0.2); }
+.tt {
+    border-left: 4px solid #fff;
+    border-right: 4px solid #fff;
+}
+.tt .icon-box {
+    background: #000;
+    border: 1px solid #444;
+}
 
-.yt { border-left: 4px solid #ff0000; border-right: 4px solid #ff0000; box-shadow: 0 0 10px rgba(255, 0, 0, 0.3); }
-.yt .icon-box { background: #ff0000; border-radius: 8px; }
+.yt {
+    border-left: 4px solid #f00;
+    border-right: 4px solid #f00;
+}
+.yt .icon-box {
+    background: #f00;
+    border-radius: 8px;
+}
 
-.sc { border-left: 4px solid #fffc00; border-right: 4px solid #fffc00; box-shadow: 0 0 10px rgba(255, 252, 0, 0.28); }
-.sc .icon-box { background: #fffc00; border-radius: 8px; }
+.sc {
+    border-left: 4px solid #fffc00;
+    border-right: 4px solid #fffc00;
+}
+.sc .icon-box {
+    background: #fffc00;
+    border-radius: 8px;
+}
 
 /* FOOTER */
+
 .footer-area {
-    margin-top: 16px;
+    margin-top: 22px;
     position: relative;
     z-index: 2;
 }
@@ -240,21 +283,21 @@ h1 {
     justify-content: center;
     gap: 8px;
     max-width: 240px;
-    margin: 0 auto 4px;
+    margin: 0 auto 8px;
 }
 
 .game-on-row .line {
     flex: 1;
     height: 1.5px;
-    background: linear-gradient(90deg, transparent, #d0d5dd);
+    background: linear-gradient(90deg,transparent,#ddd);
 }
 
 .game-on-row .line.right {
-    background: linear-gradient(90deg, #d0d5dd, transparent);
+    background: linear-gradient(90deg,#ddd,transparent);
 }
 
 .game-on-text {
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Barlow Condensed',sans-serif;
     font-size: 14px;
     font-weight: 800;
     font-style: italic;
@@ -266,7 +309,7 @@ h1 {
     width: 38px;
     height: 22px;
     fill: #e2e6ec;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 }
 
 .copyright {
@@ -274,51 +317,59 @@ h1 {
     letter-spacing: 1.5px;
     color: #a4abb6;
     font-weight: 600;
-    text-transform: uppercase;
 }
 
-/* CORNER LOGOS */
-.corner-logo {
-    position: absolute;
-    bottom: 18px;
-    width: 44px;
-    height: 44px;
-    z-index: 1;
-}
-
-.corner-ps {
-    left: 12px;
-    fill: #1b76ff;
-    filter: drop-shadow(0 0 10px rgba(27, 118, 255, 0.7));
-}
-
-.corner-xbox {
-    right: 12px;
-    fill: #32d71d;
-    filter: drop-shadow(0 0 10px rgba(50, 215, 29, 0.7));
-}
+/* RESPONSIVE */
 
 @media (max-width: 400px) {
-    .avatar { width: 118px; height: 118px; }
-    .console-img { width: 96px; }
-    h1 { font-size: 28px; }
-    .corner-logo { width: 36px; height: 36px; bottom: 14px; }
+    .card {
+        padding: 20px 14px;
+    }
+
+    .hero {
+        height: 175px;
+    }
+
+    .avatar {
+        width: 118px;
+        height: 118px;
+        min-width: 118px;
+    }
+
+    .avatar-wrap {
+        width: 130px;
+    }
+
+    .console-img {
+        width: 82px;
+        height: 120px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .links {
+        max-width: 100%;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <div class="card">
 
-    <!-- HERO -->
     <div class="hero">
-        <img src="ps5.png" alt="PS5" class="console-img console-ps" onerror="this.style.display='none'">
+
+        <img src="./ps5.png" class="console-img console-ps" alt="PS5">
 
         <div class="avatar-wrap">
-            <svg class="crown" viewBox="0 0 64 36" xmlns="http://www.w3.org/2000/svg">
+
+            <svg class="crown" viewBox="0 0 64 36">
                 <defs>
                     <linearGradient id="crownGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="0%" stop-color="#fff"/>
                         <stop offset="100%" stop-color="#b8bec9"/>
                     </linearGradient>
                 </defs>
@@ -328,13 +379,16 @@ h1 {
                 <circle fill="url(#crownGrad)" cx="56" cy="8" r="2.8"/>
                 <rect fill="url(#crownGrad)" x="8" y="32" width="48" height="3" rx="1.5"/>
             </svg>
-            <img src="me.png" class="avatar" alt="Muhamad Xalid">
+
+            <img src="./me.png" class="avatar" alt="Profile Photo"
+                 onerror="this.style.display='none'">
+
         </div>
 
-        <img src="xbox.png" alt="Xbox" class="console-img console-xbox" onerror="this.style.display='none'">
+        <img src="./xbox.png" class="console-img console-xbox" alt="Xbox">
+
     </div>
 
-    <!-- NAME -->
     <div class="name-row">
         <div class="line"></div>
         <h1>Muhamad Xalid</h1>
@@ -343,10 +397,9 @@ h1 {
 
     <div class="subtitle">GAMING PROFILE // SOCIAL LINKS</div>
 
-    <!-- SOCIAL LINKS -->
     <div class="links">
 
-        <a class="link fb" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank">
+        <a class="link fb" href="https://www.facebook.com/share/18Wpzeyend/" target="_blank" rel="noopener">
             <div class="link-left">
                 <div class="icon-box">
                     <svg viewBox="0 0 24 24" fill="#fff"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
@@ -356,7 +409,7 @@ h1 {
             <span class="arrow">›</span>
         </a>
 
-        <a class="link wa" href="https://wa.me/9647503135235" target="_blank">
+        <a class="link wa" href="https://wa.me/9647503135235" target="_blank" rel="noopener">
             <div class="link-left">
                 <div class="icon-box">
                     <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.25.7-1.44 1.34-1.99 1.41-.51.07-1.17.1-1.88-.12-.44-.14-1-.33-1.71-.64-3.01-1.3-4.97-4.35-5.12-4.55-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.2 1.04-2.5.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
@@ -366,7 +419,7 @@ h1 {
             <span class="arrow">›</span>
         </a>
 
-        <a class="link tg" href="https://t.me/Muhamadxalid0" target="_blank">
+        <a class="link tg" href="https://t.me/Muhamadxalid0" target="_blank" rel="noopener">
             <div class="link-left">
                 <div class="icon-box">
                     <svg viewBox="0 0 24 24" fill="#fff"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
@@ -386,7 +439,7 @@ h1 {
             <span class="arrow">›</span>
         </a>
 
-        <a class="link tt" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank">
+        <a class="link tt" href="https://www.tiktok.com/@hamaheroyy?_r=1&_t=ZS-97liNkSNgox" target="_blank" rel="noopener">
             <div class="link-left">
                 <div class="icon-box">
                     <svg viewBox="0 0 24 24" fill="#fff"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
@@ -396,7 +449,7 @@ h1 {
             <span class="arrow">›</span>
         </a>
 
-        <a class="link yt" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank">
+        <a class="link yt" href="https://youtube.com/@hamauk-vm5uv?si=a86nhqgPmMmwAiSn" target="_blank" rel="noopener">
             <div class="link-left">
                 <div class="icon-box">
                     <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
@@ -406,10 +459,10 @@ h1 {
             <span class="arrow">›</span>
         </a>
 
-        <a class="link sc" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank">
+        <a class="link sc" href="https://www.snapchat.com/add/muhamadm.m?share_id=1eCIFTLX9T8&locale=en-GB" target="_blank" rel="noopener">
             <div class="link-left">
                 <div class="icon-box">
-                    <svg viewBox="0 0 24 24" fill="#fff" stroke="#000" stroke-width="1.3"><path d="M12 2.5c-2.6 0-4.6 2-4.6 4.7v2.4c-.5.2-1.1.3-1.5.1-.4-.2-.9-.1-1 .3-.1.4.2.9.8 1.2.4.2.7.4.5.9-.5 1.4-1.6 2.3-2.9 2.7-.3.1-.5.4-.4.7.1.3.4.5.9.6.8.1 1.4.4 1.6 1 .2.5.6.7 1.1.6.7-.1 1.4 0 2 .3.8.5 2 .9 3.5.9s2.7-.4 3.5-.9c.6-.3 1.3-.4 2-.3.5.1.9-.1 1.1-.6.2-.6.8-.9 1.6-1 .5-.1.8-.3.9-.6.1-.3-.1-.6-.4-.7-1.3-.4-2.4-1.3-2.9-2.7-.2-.5.1-.7.5-.9.6-.3.9-.8.8-1.2-.1-.4-.6-.5-1-.3-.4.2-1 .1-1.5-.1V7.2c0-2.7-2-4.7-4.6-4.7z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="#000"><path d="M12 2.5c-2.6 0-4.6 2-4.6 4.7v2.4c-.5.2-1.1.3-1.5.1-.4-.2-.9-.1-1 .3-.1.4.2.9.8 1.2.4.2.7.4.5.9-.5 1.4-1.6 2.3-2.9 2.7-.3.1-.5.4-.4.7.1.3.4.5.9.6.8.1 1.4.4 1.6 1 .2.5.6.7 1.1.6.7-.1 1.4 0 2 .3.8.5 2 .9 3.5.9s2.7-.4 3.5-.9c.6-.3 1.3-.4 2-.3.5.1.9-.1 1.1-.6.2-.6.8-.9 1.6-1 .5-.1.8-.3.9-.6.1-.3-.1-.6-.4-.7-1.3-.4-2.4-1.3-2.9-2.7-.2-.5.1-.7.5-.9.6-.3.9-.8.8-1.2-.1-.4-.6-.5-1-.3-.4.2-1 .1-1.5-.1V7.2c0-2.7-2-4.7-4.6-4.7z"/></svg>
                 </div>
                 Snapchat
             </div>
@@ -418,27 +471,21 @@ h1 {
 
     </div>
 
-    <!-- FOOTER -->
     <div class="footer-area">
         <div class="game-on-row">
             <div class="line"></div>
             <div class="game-on-text">GAME ON</div>
             <div class="line right"></div>
         </div>
+
         <svg class="gamepad-icon" viewBox="0 0 64 38">
             <path d="M46 6H18C9.2 6 2 13.2 2 22c0 6.2 3.6 11.6 8.8 14.1 2.2 1.1 4.9.3 6.2-1.8L21 28h22l4 6.3c1.3 2.1 4 2.9 6.2 1.8C58.4 33.6 62 28.2 62 22c0-8.8-7.2-16-16-16zM22 21h-4v4h-4v-4h-4v-4h4v-4h4v4h4v4zm20 1a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5zm7-4a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
         </svg>
-        <div class="copyright">SYSTEM DESIGNED BY MUHAMAD XALID © 2026</div>
+
+        <div class="copyright">
+            SYSTEM DESIGNED BY MUHAMAD XALID © 2026
+        </div>
     </div>
-
-    <!-- CORNER LOGOS -->
-    <svg class="corner-logo corner-ps" viewBox="0 0 24 24">
-        <path d="M8.985 2.596v17.548l3.915 1.261V6.688c0-.69.304-1.151.794-.991.636.181.76.814.76 1.505v5.876c2.441 1.193 4.362-.002 4.362-3.153 0-3.237-1.126-4.675-4.438-5.827-1.307-.448-3.728-1.186-5.393-1.502zm4.656 16.242l6.296-2.275c.715-.258.826-.625.246-.818-.586-.192-1.637-.139-2.357.123l-4.205 1.504v-2.382l.24-.085s1.201-.42 2.913-.615c1.696-.18 3.785.03 5.437.661 1.848.601 2.04 1.472 1.576 2.072-.465.6-1.622 1.036-1.622 1.036l-8.544 3.107V18.84zM1.807 18.6c-1.9-.545-2.214-1.668-1.352-2.32.801-.586 2.16-1.052 2.16-1.052l5.616-2.013v2.313L4.205 16.95c-.705.271-.825.632-.239.826.586.195 1.637.15 2.343-.12L8.23 16.95v2.074c-.12.03-.256.044-.39.073-1.939.331-3.995.196-6.033-.497z"/>
-    </svg>
-
-    <svg class="corner-logo corner-xbox" viewBox="0 0 24 24">
-        <path d="M4.102 21.033C6.211 22.881 8.977 24 12 24c3.026 0 5.789-1.119 7.902-2.967 1.877-1.912-4.316-8.709-7.902-11.417-3.582 2.708-9.779 9.505-7.898 11.417zm11.16-14.406c2.5 2.961 7.484 10.313 6.076 12.912C23.002 17.48 24 14.861 24 12.004c0-3.34-1.365-6.362-3.57-8.536 0 0-.027-.022-.082-.042-.063-.022-.152-.045-.281-.045-.592 0-1.985.434-4.805 3.246zM3.654 3.426c-.057.02-.082.041-.086.042C1.365 5.642 0 8.664 0 12.004c0 2.854.998 5.473 2.661 7.533-1.401-2.599 3.579-9.951 6.08-12.91-2.82-2.813-4.216-3.245-4.806-3.245-.131 0-.223.021-.281.044zm8.347-.838c-1.805 0-4.289-1.084-6.06-1.804C7.547.277 9.726 0 12 0c2.275 0 4.453.277 6.06.784-1.771.72-4.254 1.804-6.059 1.804z"/>
-    </svg>
 
 </div>
 
