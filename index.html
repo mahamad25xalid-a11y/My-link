@@ -13,7 +13,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    border-radius: 0 !important;
 }
 
 body {
@@ -31,15 +30,16 @@ body {
     width: 100%;
     max-width: 440px;
     padding: 26px 18px 22px;
+    border-radius: 12px;
     text-align: center;
     background:
-        radial-gradient(circle at 0% 22%, rgba(0, 102, 255, 0.58) 0%, transparent 45%),
-        radial-gradient(circle at 100% 22%, rgba(0, 210, 40, 0.52) 0%, transparent 45%),
-        radial-gradient(circle at 0% 62%, rgba(0, 85, 255, 0.45) 0%, transparent 38%),
-        radial-gradient(circle at 100% 62%, rgba(0, 200, 35, 0.42) 0%, transparent 38%),
-        linear-gradient(180deg, #060a12 0%, #090d14 50%, #030406 100%);
-    border: 2px solid #2c384d;
-    box-shadow: 0 0 40px rgba(0, 0, 0, 0.95);
+        radial-gradient(circle at 0% 22%, rgba(0, 102, 255, 0.52) 0%, transparent 46%),
+        radial-gradient(circle at 100% 22%, rgba(0, 210, 40, 0.45) 0%, transparent 46%),
+        radial-gradient(circle at 0% 68%, rgba(0, 85, 255, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 100% 68%, rgba(0, 200, 35, 0.32) 0%, transparent 40%),
+        linear-gradient(180deg, #070c16 0%, #090e17 55%, #030406 100%);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.9);
     overflow: hidden;
 }
 
@@ -49,7 +49,7 @@ body {
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    min-height: 195px;
+    min-height: 192px;
     margin-bottom: 10px;
 }
 
@@ -64,12 +64,12 @@ body {
 
 .ps5 {
     left: -6px;
-    filter: drop-shadow(0 0 18px rgba(0, 119, 255, 0.85));
+    filter: drop-shadow(0 0 16px rgba(0, 119, 255, 0.75));
 }
 
 .xbox {
     right: -6px;
-    filter: drop-shadow(0 0 18px rgba(0, 220, 40, 0.85));
+    filter: drop-shadow(0 0 16px rgba(0, 220, 40, 0.75));
 }
 
 .avatar-wrap {
@@ -81,27 +81,27 @@ body {
 }
 
 .crown {
-    font-size: 38px;
-    background: linear-gradient(180deg, #ffffff 0%, #b8c2d1 55%, #7a8599 100%);
+    font-size: 36px;
+    background: linear-gradient(180deg, #ffffff 0%, #c4cedc 60%, #8692a6 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    margin-bottom: 4px;
-    filter: drop-shadow(0 2px 10px rgba(255, 255, 255, 0.35));
+    margin-bottom: 6px;
+    filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.25));
 }
 
 .avatar-ring {
-    width: 148px;
-    height: 148px;
-    padding: 5px;
-    background: linear-gradient(145deg, #ffffff, #8f98a8, #ffffff);
-    box-shadow:
-        0 0 22px rgba(255, 255, 255, 0.35),
-        0 0 40px rgba(0, 120, 255, 0.25);
+    width: 146px;
+    height: 146px;
+    border-radius: 12px;
+    padding: 3px;
+    background: linear-gradient(145deg, rgba(255,255,255,0.95), rgba(145,158,178,0.65), rgba(255,255,255,0.9));
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.65);
 }
 
 .avatar {
     width: 100%;
     height: 100%;
+    border-radius: 9px;
     object-fit: cover;
     object-position: center 22%;
     display: block;
@@ -114,19 +114,19 @@ body {
     align-items: center;
     justify-content: center;
     gap: 12px;
-    margin-top: 10px;
+    margin-top: 12px;
 }
 
 .name-row::before,
 .name-row::after {
     content: "";
     flex: 1;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.85));
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.75));
 }
 
 .name-row::after {
-    background: linear-gradient(90deg, rgba(255,255,255,0.85), transparent);
+    background: linear-gradient(90deg, rgba(255,255,255,0.75), transparent);
 }
 
 h1 {
@@ -139,7 +139,6 @@ h1 {
     background: linear-gradient(180deg, #ffffff 30%, #c8d2e0 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.8));
 }
 
 .subtitle {
@@ -147,18 +146,18 @@ h1 {
     font-size: 13px;
     font-weight: 800;
     font-style: italic;
-    color: #d0d8e4;
+    color: #c7d1df;
     letter-spacing: 2.2px;
     margin: 4px 0 22px;
 }
 
-/* SOCIAL LINKS - SQUARE */
+/* SOCIAL LINKS */
 .links {
     position: relative;
     z-index: 2;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 11px;
     padding: 0 4px;
 }
 
@@ -168,49 +167,47 @@ h1 {
     align-items: center;
     justify-content: space-between;
     padding: 8px 16px 8px 10px;
-    background: linear-gradient(180deg, #1b2029 0%, #07090d 100%);
+    background: linear-gradient(180deg, #191f2a 0%, #090c12 100%);
     color: white;
     text-decoration: none;
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 700;
-    border-top: 1px solid #303846;
-    border-bottom: 1px solid #222730;
-    border-left: 6px solid var(--accent);
-    border-right: 6px solid var(--accent);
-    box-shadow:
-        0 4px 14px rgba(0, 0, 0, 0.65),
-        inset 0 1px 0 rgba(255, 255, 255, 0.12);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 4px solid var(--accent);
+    border-right: 4px solid var(--accent);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
 .link:hover {
     transform: translateY(-2px);
-    filter: brightness(1.15);
-    box-shadow: 0 0 16px var(--accent);
+    border-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 55%, transparent);
 }
 
 .link-left {
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 16px;
 }
 
 .icon-box {
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
     background: var(--accent);
     color: #ffffff;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 21px;
+    font-size: 20px;
     flex-shrink: 0;
-    box-shadow: 0 0 10px rgba(0,0,0,0.4);
 }
 
 .arrow {
-    font-size: 19px;
-    color: #ffffff;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
 }
 
 /* BRAND COLORS */
@@ -221,7 +218,7 @@ h1 {
 .tt { --accent: #ffffff; }
 .tt .icon-box {
     background: #0d0d0d;
-    border: 1px solid #3a3a3a;
+    border: 1px solid rgba(255,255,255,0.18);
     color: #ffffff;
     text-shadow: -1.5px 0 #00f2ea, 1.5px 0 #ff0050;
 }
@@ -229,10 +226,10 @@ h1 {
 .sc { --accent: #fffc00; }
 .sc .icon-box { color: #000000; }
 
-/* FOOTER - SQUARE BOXES */
+/* FOOTER */
 .footer-wrap {
     position: relative;
-    margin-top: 24px;
+    margin-top: 22px;
     display: flex;
     align-items: stretch;
     justify-content: space-between;
@@ -240,31 +237,33 @@ h1 {
 }
 
 .brand-box {
-    width: 64px;
+    width: 60px;
+    border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(180deg, #121722 0%, #07090e 100%);
-    border: 1px solid #2a3446;
-    font-size: 34px;
+    background: linear-gradient(180deg, #131924 0%, #070a10 100%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 32px;
     flex-shrink: 0;
 }
 
 .ps-logo {
     color: #0d6efd;
-    filter: drop-shadow(0 0 12px rgba(13, 110, 253, 0.7));
+    filter: drop-shadow(0 0 10px rgba(13, 110, 253, 0.55));
 }
 
 .xbox-logo {
     color: #36d62a;
-    filter: drop-shadow(0 0 12px rgba(54, 214, 42, 0.7));
+    filter: drop-shadow(0 0 10px rgba(54, 214, 42, 0.55));
 }
 
 .footer-center {
     flex: 1;
-    padding: 10px 8px;
-    background: linear-gradient(180deg, #121722 0%, #07090e 100%);
-    border: 1px solid #2a3446;
+    border-radius: 8px;
+    padding: 10px 10px;
+    background: linear-gradient(180deg, #131924 0%, #070a10 100%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -284,7 +283,7 @@ h1 {
     content: "";
     flex: 1;
     height: 1px;
-    background: rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.45);
 }
 
 .game-on {
@@ -298,10 +297,9 @@ h1 {
 }
 
 .controller-icon {
-    font-size: 24px;
+    font-size: 23px;
     color: #d6dde8;
     margin-bottom: 5px;
-    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.25));
 }
 
 .copyright {
